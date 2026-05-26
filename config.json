@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoiceencrypt",
+        "uuid": 10350500,
+        "checksum": "t6piq"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
